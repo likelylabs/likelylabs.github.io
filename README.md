@@ -13,6 +13,8 @@ are committed — there is no build step and no Jekyll processing.
   photoswipe, tennisserve), plus `undertone-privacy.html`.
 - `hkradio/`, `hktwradio/`, `sgradio/`, `myradio/` — one-link landing pages
   that send a visitor to the right store for their device.
+- `puckvision/` — PuckVision: landing page, `privacy.html` and `support.html` (the
+  App Store listing and the app link the last two).
 - `assets/` (with `assets/large/`) — station logos and artwork served at
   `likelylabs.com/assets/…` and referenced by the station backup feeds.
 - `app-ads.txt`, `sellers.json` — advertising authorization files.
